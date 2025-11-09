@@ -2,7 +2,10 @@
 import { 
     saludoPersonalizado,
     calcularPromedio,
-    contarHasta
+    contarHasta,
+    calcularSubtotal,
+    calcularIVA,
+    calcularTotal
 } from "./modulos/index.js";
 
 // Ejercicio1-------------------------------------------------------------------------------------------------
@@ -34,3 +37,23 @@ contarHasta(numeroIngresado);
 
 // Ejercicio4-------------------------------------------------------------------------------------------------
 
+// Solicitamos al usuario la cantidad de productos y el precio unitario
+const cantidad = parseFloat(prompt("Ingrese la cantidad de productos:"));
+const precioUnitario = parseFloat(prompt("Ingrese el precio unitario del producto:"));
+
+// Calculamos el subtotal, el IVA y el total
+const subtotal = calcularSubtotal(cantidad, precioUnitario);
+const iva = calcularIVA(subtotal);
+const total = calcularTotal(subtotal, iva);
+
+// Mostramos los resultados
+alert(`Resumen de la compra:
+- Subtotal: $${subtotal}
+- IVA (19%): $${iva}
+- Total a pagar: $${total}`);
+console.log(`Resumen de la compra:
+- Subtotal: $${subtotal}
+- IVA (19%): $${iva}
+- Total a pagar: $${total}`);
+
+//Ejercicio5-------------------------------------------------------------------------------------------------

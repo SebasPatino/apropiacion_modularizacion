@@ -1,9 +1,12 @@
 // Importa la función el módulo personalizado
-import { saludoPersonalizado } from "./saludoPersonalizado.js";
-import { calcularPromedio } from "./calcularPromedio.js";
-import { contarHasta } from "./contarHasta.js";
+import { saludoPersonalizado } from "./ejercicio1.js";
+import { calcularPromedio } from "./ejercicio2.js";
+import { contarHasta } from "./ejercicio3.js";
+import { calcularSubtotal, calcularIVA, calcularTotal } from "./ejercicio4.js";
+
 
 // Reexporta la función para que pueda ser importada desde este archivo
-export * from "./saludoPersonalizado.js";
-export * from "./calcularPromedio.js";
-export * from "./contarHasta.js";
+export * from "./ejercicio1.js";
+export * from "./ejercicio2.js";
+export * from "./ejercicio3.js";
+export * from "./ejercicio4.js";
